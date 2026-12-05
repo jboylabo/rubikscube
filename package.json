@@ -1,0 +1,33 @@
+{
+  "dependencies": {
+    "nitro-ui-core": "0.3.0",
+    "nitro-ui-renderer": "0.3.0",
+    "nitro-ui-navigation": "0.3.0",
+    "nitro-ui-glass": "0.3.0",
+    "nitro-ui-cli": "0.3.0",
+    "react": "19.3.0",
+    "app-rubikscube": "workspace:*"
+  },
+  "workspaces": [
+    "Modules/*"
+  ],
+  "name": "rubikscube",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "android": "nitro-ui android",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "e2e run",
+    "test:e2e:bun": "bunx --bun e2e run"
+  },
+  "devDependencies": {
+    "@e2e-dev/core": "^0.26.1",
+    "@e2e-dev/mobile": "^0.13.1",
+    "@types/react": "19.3.0",
+    "e2e": "^0.26.1",
+    "typescript": "7.0.2"
+  }
+}

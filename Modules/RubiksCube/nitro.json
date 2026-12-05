@@ -1,0 +1,22 @@
+{
+  "environment": "bare",
+  "cxxNamespace": [
+    "app",
+    "rubikscube"
+  ],
+  "apple": {
+    "moduleName": "RubiksCube"
+  },
+  "android": {
+    "namespace": [
+      "app",
+      "rubikscube"
+    ],
+    "cxxLibName": "RubiksCube"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}
